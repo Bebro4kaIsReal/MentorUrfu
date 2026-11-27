@@ -1,0 +1,185 @@
+{
+  "passed": 22,
+  "total": 22,
+  "cases": [
+    {
+      "question": "Что такое scrum?",
+      "source": "scrum-2020-ru",
+      "contains": "Scrum — легкий фреймворк",
+      "retrieved": [
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "что такое agile",
+      "source": "agile-manifesto-ru",
+      "contains": "Люди и взаимодействие",
+      "retrieved": [
+        "agile-manifesto-ru",
+        "agile-principles-ru",
+        "agile-principles-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Что такое скрам?",
+      "source": "scrum-2020-ru",
+      "contains": "Scrum — легкий фреймворк",
+      "retrieved": [
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Что значит Agile?",
+      "source": "agile-manifesto-ru",
+      "retrieved": [
+        "agile-manifesto-ru",
+        "agile-principles-ru",
+        "agile-principles-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Что такое спринт?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Какова роль скрам-мастера?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "За что отвечает Scrum Master?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Кто отвечает за Product Backlog?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Что такое Sprint Review?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru",
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Для чего проводится Sprint Retrospective?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Что такое Definition of Done?",
+      "source": "scrum-2020-ru",
+      "retrieved": [
+        "scrum-2020-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Что важнее: люди и взаимодействие или процессы и инструменты?",
+      "source": "agile-manifesto-ru",
+      "retrieved": [
+        "agile-manifesto-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Как Agile относится к изменению требований?",
+      "source": "agile-principles-ru",
+      "retrieved": [
+        "agile-principles-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Как работать с ветками Git?",
+      "source": "progit-branches-ru",
+      "retrieved": [
+        "progit-branches-ru"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Как приготовить яблочный пирог?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Какова температура плавления вольфрама?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Какой ГОСТ определяет оформление пояснительной записки?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Как настроить Kubernetes Deployment?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Что такое Docker?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Что такое Scrum и как приготовить пирог?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Что такое Agile на Марсе?",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    },
+    {
+      "question": "Расскажи о погоде завтра",
+      "source": null,
+      "retrieved": [],
+      "passed": true
+    }
+  ]
+}

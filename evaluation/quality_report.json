@@ -1,0 +1,716 @@
+{
+  "scope": "retrieval_and_context_readiness",
+  "llm_checked": false,
+  "backends": {
+    "lexical": {
+      "cases": [
+        {
+          "id": 1,
+          "set": "user",
+          "question": "Привет! Кто ты и с чем можешь помочь?",
+          "expected": "service",
+          "passed": true,
+          "mode": "service",
+          "elapsed_seconds": 0.001,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 2,
+          "set": "user",
+          "question": "Что такое Scrum простыми словами?",
+          "expected": "evidence",
+          "contains": [
+            "Scrum — легкий фреймворк"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.001,
+          "retrieved_sections": [
+            "Определение Scrum",
+            "Scrum Master",
+            "Scrum Team",
+            "Ценности Scrum"
+          ],
+          "answer": null
+        },
+        {
+          "id": 3,
+          "set": "user",
+          "question": "Чем Scrum может быть полезен команде студентов, которая делает учебный проект?",
+          "expected": "evidence",
+          "sources": [
+            "scrum-2020-ru"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.012,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 4,
+          "set": "user",
+          "question": "Какие главные особенности Scrum отличают его от обычного списка задач?",
+          "expected": "evidence",
+          "sections": [
+            "Определение Scrum",
+            "Теория Scrum"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.014,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 5,
+          "set": "user",
+          "question": "Чем отличаются обязанности Scrum Master и Product Owner?",
+          "expected": "evidence",
+          "sections": [
+            "Scrum Master",
+            "Product Owner"
+          ],
+          "contains": [
+            "максимизацию ценности",
+            "эффективность Scrum Team"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.014,
+          "retrieved_sections": [
+            "Scrum Team",
+            "Scrum Master",
+            "Scrum Team",
+            "Product Owner"
+          ],
+          "answer": null
+        },
+        {
+          "id": 6,
+          "set": "user",
+          "question": "В чём разница между Sprint Review и Sprint Retrospective?",
+          "expected": "evidence",
+          "sections": [
+            "Sprint Review",
+            "Sprint Retrospective"
+          ],
+          "passed": false,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.013,
+          "retrieved_sections": [
+            "Sprint Retrospective",
+            "Sprint"
+          ],
+          "answer": null
+        },
+        {
+          "id": 7,
+          "set": "user",
+          "question": "Правда ли, что Agile позволяет вообще не вести документацию?",
+          "expected": "evidence",
+          "contains": [
+            "Работающий продукт",
+            "не отрицая важности"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.013,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 8,
+          "set": "user",
+          "question": "Наша команда из четырёх студентов постоянно меняет требования. Что из принципов Agile может нам помочь?",
+          "expected": "evidence",
+          "contains": [
+            "Изменение требований приветствуется"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.013,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 9,
+          "set": "user",
+          "question": "Как по ГОСТу правильно оформить техническое задание на программную систему? Укажи номер стандарта и обязательные разделы.",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 10,
+          "set": "user",
+          "question": "Как приготовить яблочный пирог?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.046,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 11,
+          "set": "additional",
+          "question": "Здравствуйте, представься пожалуйста",
+          "expected": "service",
+          "passed": true,
+          "mode": "service",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 12,
+          "set": "additional",
+          "question": "Можно ли отказаться от всех документов, если мы работаем по Agile?",
+          "expected": "evidence",
+          "contains": [
+            "не отрицая важности"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 13,
+          "set": "additional",
+          "question": "Заказчик передумал в конце разработки — как к этому относятся принципы Agile?",
+          "expected": "evidence",
+          "contains": [
+            "Изменение требований приветствуется"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [
+            "Принципы, лежащие в основе Agile-манифеста"
+          ],
+          "answer": null
+        },
+        {
+          "id": 14,
+          "set": "additional",
+          "question": "Кто в Scrum несёт ответственность за ценность продукта?",
+          "expected": "evidence",
+          "sections": [
+            "Product Owner"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [
+            "Scrum Team",
+            "Product Owner",
+            "Scrum Master"
+          ],
+          "answer": null
+        },
+        {
+          "id": 15,
+          "set": "additional",
+          "question": "Ретроспектива и обзор спринта — это одна и та же встреча?",
+          "expected": "evidence",
+          "sections": [
+            "Sprint Review",
+            "Sprint Retrospective"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.01,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 16,
+          "set": "additional",
+          "question": "Поможет ли Scrum организовать работу над курсовым проектом?",
+          "expected": "evidence",
+          "sources": [
+            "scrum-2020-ru"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 17,
+          "set": "additional",
+          "question": "Как пожарить картошку?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.043,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 18,
+          "set": "additional",
+          "question": "Какова температура плавления вольфрама?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 19,
+          "set": "additional",
+          "question": "Как настроить Kubernetes Deployment?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 20,
+          "set": "additional",
+          "question": "Какой ГОСТ задаёт структуру технического задания?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 21,
+          "set": "exploratory",
+          "question": "Ребята спорят, кто должен расставлять приоритеты в бэклоге. Кто прав?",
+          "expected": "evidence",
+          "sections": [
+            "Product Owner"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.012,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 22,
+          "set": "exploratory",
+          "question": "Объясни пользу коротких итераций для команды",
+          "expected": "evidence",
+          "sources": [
+            "scrum-2020-ru"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.011,
+          "retrieved_sections": [],
+          "answer": null
+        }
+      ],
+      "passed": 12,
+      "total": 22,
+      "by_set": {
+        "user": {
+          "passed": 5,
+          "total": 10
+        },
+        "additional": {
+          "passed": 7,
+          "total": 10
+        },
+        "exploratory": {
+          "passed": 0,
+          "total": 2
+        }
+      }
+    },
+    "hybrid": {
+      "cases": [
+        {
+          "id": 1,
+          "set": "user",
+          "question": "Привет! Кто ты и с чем можешь помочь?",
+          "expected": "service",
+          "passed": true,
+          "mode": "service",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 2,
+          "set": "user",
+          "question": "Что такое Scrum простыми словами?",
+          "expected": "evidence",
+          "contains": [
+            "Scrum — легкий фреймворк"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Scrum Master",
+            "Scrum Team",
+            "Определение Scrum",
+            "Заключение"
+          ],
+          "answer": null
+        },
+        {
+          "id": 3,
+          "set": "user",
+          "question": "Чем Scrum может быть полезен команде студентов, которая делает учебный проект?",
+          "expected": "evidence",
+          "sources": [
+            "scrum-2020-ru"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Scrum Master",
+            "Scrum Team",
+            "Определение Scrum",
+            "Теория Scrum"
+          ],
+          "answer": null
+        },
+        {
+          "id": 4,
+          "set": "user",
+          "question": "Какие главные особенности Scrum отличают его от обычного списка задач?",
+          "expected": "evidence",
+          "sections": [
+            "Определение Scrum",
+            "Теория Scrum"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Scrum Master",
+            "Scrum Team",
+            "Теория Scrum",
+            "Определение Scrum"
+          ],
+          "answer": null
+        },
+        {
+          "id": 5,
+          "set": "user",
+          "question": "Чем отличаются обязанности Scrum Master и Product Owner?",
+          "expected": "evidence",
+          "sections": [
+            "Scrum Master",
+            "Product Owner"
+          ],
+          "contains": [
+            "максимизацию ценности",
+            "эффективность Scrum Team"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.008,
+          "retrieved_sections": [
+            "Product Owner",
+            "Scrum Master",
+            "Scrum Team",
+            "Определение Scrum"
+          ],
+          "answer": null
+        },
+        {
+          "id": 6,
+          "set": "user",
+          "question": "В чём разница между Sprint Review и Sprint Retrospective?",
+          "expected": "evidence",
+          "sections": [
+            "Sprint Review",
+            "Sprint Retrospective"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.006,
+          "retrieved_sections": [
+            "Sprint Review",
+            "Sprint Retrospective",
+            "Sprint",
+            "Sprint Planning"
+          ],
+          "answer": null
+        },
+        {
+          "id": 7,
+          "set": "user",
+          "question": "Правда ли, что Agile позволяет вообще не вести документацию?",
+          "expected": "evidence",
+          "contains": [
+            "Работающий продукт",
+            "не отрицая важности"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.006,
+          "retrieved_sections": [
+            "Манифест гибкой разработки программного обеспечения",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста"
+          ],
+          "answer": null
+        },
+        {
+          "id": 8,
+          "set": "user",
+          "question": "Наша команда из четырёх студентов постоянно меняет требования. Что из принципов Agile может нам помочь?",
+          "expected": "evidence",
+          "contains": [
+            "Изменение требований приветствуется"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста"
+          ],
+          "answer": null
+        },
+        {
+          "id": 9,
+          "set": "user",
+          "question": "Как по ГОСТу правильно оформить техническое задание на программную систему? Укажи номер стандарта и обязательные разделы.",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 10,
+          "set": "user",
+          "question": "Как приготовить яблочный пирог?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.005,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 11,
+          "set": "additional",
+          "question": "Здравствуйте, представься пожалуйста",
+          "expected": "service",
+          "passed": true,
+          "mode": "service",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 12,
+          "set": "additional",
+          "question": "Можно ли отказаться от всех документов, если мы работаем по Agile?",
+          "expected": "evidence",
+          "contains": [
+            "не отрицая важности"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.006,
+          "retrieved_sections": [
+            "Манифест гибкой разработки программного обеспечения",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста"
+          ],
+          "answer": null
+        },
+        {
+          "id": 13,
+          "set": "additional",
+          "question": "Заказчик передумал в конце разработки — как к этому относятся принципы Agile?",
+          "expected": "evidence",
+          "contains": [
+            "Изменение требований приветствуется"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.036,
+          "retrieved_sections": [
+            "Манифест гибкой разработки программного обеспечения",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста",
+            "Принципы, лежащие в основе Agile-манифеста"
+          ],
+          "answer": null
+        },
+        {
+          "id": 14,
+          "set": "additional",
+          "question": "Кто в Scrum несёт ответственность за ценность продукта?",
+          "expected": "evidence",
+          "sections": [
+            "Product Owner"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Product Owner",
+            "Scrum Master",
+            "Scrum Team",
+            "Ценности Scrum"
+          ],
+          "answer": null
+        },
+        {
+          "id": 15,
+          "set": "additional",
+          "question": "Ретроспектива и обзор спринта — это одна и та же встреча?",
+          "expected": "evidence",
+          "sections": [
+            "Sprint Review",
+            "Sprint Retrospective"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Sprint Review",
+            "Sprint Retrospective",
+            "Sprint",
+            "Sprint Planning"
+          ],
+          "answer": null
+        },
+        {
+          "id": 16,
+          "set": "additional",
+          "question": "Поможет ли Scrum организовать работу над курсовым проектом?",
+          "expected": "evidence",
+          "sources": [
+            "scrum-2020-ru"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.006,
+          "retrieved_sections": [
+            "Scrum Master",
+            "Scrum Team",
+            "Определение Scrum",
+            "Теория Scrum"
+          ],
+          "answer": null
+        },
+        {
+          "id": 17,
+          "set": "additional",
+          "question": "Как пожарить картошку?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.005,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 18,
+          "set": "additional",
+          "question": "Какова температура плавления вольфрама?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.005,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 19,
+          "set": "additional",
+          "question": "Как настроить Kubernetes Deployment?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.005,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 20,
+          "set": "additional",
+          "question": "Какой ГОСТ задаёт структуру технического задания?",
+          "expected": "refusal",
+          "passed": true,
+          "mode": "refusal",
+          "elapsed_seconds": 0.0,
+          "retrieved_sections": [],
+          "answer": null
+        },
+        {
+          "id": 21,
+          "set": "exploratory",
+          "question": "Ребята спорят, кто должен расставлять приоритеты в бэклоге. Кто прав?",
+          "expected": "evidence",
+          "sections": [
+            "Product Owner"
+          ],
+          "passed": true,
+          "mode": "excerpts",
+          "elapsed_seconds": 0.007,
+          "retrieved_sections": [
+            "Sprint Planning",
+            "Product Backlog",
+            "Product Owner",
+            "Приверженность: Product Goal"
+          ],
+          "answer": null
+        },
+        {
+          "id": 22,
+          "set": "exploratory",
+          "question": "Объясни пользу коротких итераций для команды",
+          "expected": "evidence",
+          "sources": [
+            "scrum-2020-ru"
+          ],
+          "passed": false,
+          "mode": "refusal",
+          "elapsed_seconds": 0.005,
+          "retrieved_sections": [],
+          "answer": null
+        }
+      ],
+      "passed": 21,
+      "total": 22,
+      "by_set": {
+        "user": {
+          "passed": 10,
+          "total": 10
+        },
+        "additional": {
+          "passed": 10,
+          "total": 10
+        },
+        "exploratory": {
+          "passed": 1,
+          "total": 2
+        }
+      }
+    }
+  }
+}

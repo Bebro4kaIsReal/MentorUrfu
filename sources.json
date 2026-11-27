@@ -1,0 +1,28 @@
+[
+  {
+    "id": "scrum-2020-ru", "title": "Руководство по Scrum, ноябрь 2020",
+    "authors": "Ken Schwaber, Jeff Sutherland", "version": "2020-11",
+    "url": "https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Russian.pdf",
+    "format": "pdf", "license": "CC BY-SA 4.0", "topic": "Scrum"
+  },
+  {
+    "id": "agile-manifesto-ru", "title": "Манифест гибкой разработки программного обеспечения",
+    "authors": "Авторы Agile Manifesto", "version": "2001",
+    "url": "https://agilemanifesto.org/iso/ru/manifesto.html",
+    "exclude_selectors": ["font:has(> a[href^='/iso/'])"],
+    "chunk_size": 3000,
+    "format": "html", "license": "Copyright 2001, авторы манифеста; уведомление сохраняется в исходной копии", "topic": "Agile"
+  },
+  {
+    "id": "agile-principles-ru", "title": "Принципы, лежащие в основе Agile-манифеста",
+    "authors": "Авторы Agile Manifesto", "version": "2001",
+    "url": "https://agilemanifesto.org/iso/ru/principles.html",
+    "format": "html", "license": "Copyright 2001, авторы манифеста; уведомление сохраняется в исходной копии", "topic": "Agile"
+  },
+  {
+    "id": "progit-branches-ru", "title": "Pro Git: Работа с ветками",
+    "authors": "Scott Chacon, Ben Straub и переводчики Pro Git", "version": "2, веб-редакция",
+    "url": "https://git-scm.com/book/ru/v2/Ветвление-в-Git-Работа-с-ветками",
+    "format": "html", "selector": "#main", "license": "CC BY-NC-SA 3.0", "topic": "Git"
+  }
+]
